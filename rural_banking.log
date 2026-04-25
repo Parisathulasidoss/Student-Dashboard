@@ -1,0 +1,404 @@
+2025-09-23 11:00:14,381 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-23 11:00:14,381 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-23 11:00:14,381 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-23 11:00:14,430 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:14,527 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:14,598 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:14,691 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:14,801 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:14,806 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-23 11:00:14,906 - __main__ - ERROR - Database connection failed: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:14,906 - __main__ - ERROR - Database connection failed
+2025-09-23 11:00:14,906 - __main__ - ERROR - Failed to initialize application
+2025-09-23 11:00:18,202 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-23 11:00:18,202 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-23 11:00:18,202 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-23 11:00:18,212 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:18,303 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:18,396 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:18,477 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:18,555 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:18,559 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-23 11:00:18,638 - __main__ - ERROR - Database connection failed: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:18,638 - __main__ - ERROR - Database connection failed
+2025-09-23 11:00:18,638 - __main__ - ERROR - Failed to initialize application
+2025-09-23 11:00:21,723 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-23 11:00:21,723 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-23 11:00:21,723 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-23 11:00:21,733 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:21,815 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:21,908 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:21,974 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:22,079 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:22,083 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-23 11:00:22,182 - __main__ - ERROR - Database connection failed: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:22,182 - __main__ - ERROR - Database connection failed
+2025-09-23 11:00:22,182 - __main__ - ERROR - Failed to initialize application
+2025-09-23 11:00:25,277 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-23 11:00:25,277 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-23 11:00:25,277 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-23 11:00:25,294 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:25,375 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:25,463 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:25,541 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:25,620 - __main__ - ERROR - Failed to create database connection: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:25,630 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-23 11:00:25,711 - __main__ - ERROR - Database connection failed: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-09-23 11:00:25,711 - __main__ - ERROR - Database connection failed
+2025-09-23 11:00:25,711 - __main__ - ERROR - Failed to initialize application
+2025-09-23 18:36:11,514 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-23 18:36:11,514 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-23 18:36:11,514 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-23 18:36:11,553 - __main__ - ERROR - Failed to create database connection: 1049 (42000): Unknown database 'rural_banking'
+2025-09-23 18:36:11,623 - __main__ - ERROR - Failed to create database connection: 1049 (42000): Unknown database 'rural_banking'
+2025-09-23 18:36:11,703 - __main__ - ERROR - Failed to create database connection: 1049 (42000): Unknown database 'rural_banking'
+2025-09-23 18:36:11,787 - __main__ - ERROR - Failed to create database connection: 1049 (42000): Unknown database 'rural_banking'
+2025-09-23 18:36:11,862 - __main__ - ERROR - Failed to create database connection: 1049 (42000): Unknown database 'rural_banking'
+2025-09-23 18:36:11,865 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-23 18:36:11,949 - __main__ - ERROR - Database connection failed: 1049 (42000): Unknown database 'rural_banking'
+2025-09-23 18:36:11,949 - __main__ - ERROR - Database connection failed
+2025-09-23 18:36:11,949 - __main__ - ERROR - Failed to initialize application
+2025-09-23 18:53:49,439 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-23 18:53:49,440 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-23 18:53:49,440 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-23 18:53:49,475 - __main__ - INFO - Database 'rural_banking' created or already exists
+2025-09-23 18:53:49,857 - __main__ - INFO - Database tables created successfully
+2025-09-23 18:53:50,268 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-23 18:53:50,269 - __main__ - INFO - Database connection established successfully
+2025-09-23 18:53:50,269 - __main__ - INFO - Starting Rural Banking Security Framework...
+2025-09-23 18:53:50,366 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.112.73.153:5000
+2025-09-23 18:53:50,366 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-23 18:53:55,654 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:53:55] "GET / HTTP/1.1" 200 -
+2025-09-23 18:53:55,838 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:53:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-23 18:54:32,323 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:54:32] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:54:32,607 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:54:32] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-09-23 18:54:56,360 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:54:56] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:54:56,675 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:54:56] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-09-23 18:55:34,688 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:55:34] "OPTIONS /api/register HTTP/1.1" 200 -
+2025-09-23 18:55:35,098 - __main__ - ERROR - Query execution error: 1265 (01000): Data truncated for column 'event_type' at row 1
+2025-09-23 18:55:35,098 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:55:35] "[35m[1mPOST /api/register HTTP/1.1[0m" 201 -
+2025-09-23 18:55:36,111 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:55:36] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-23 18:55:36,417 - __main__ - ERROR - Balance retrieval error: list indices must be integers or slices, not str
+2025-09-23 18:55:36,418 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:55:36] "[35m[1mGET /api/balance HTTP/1.1[0m" 500 -
+2025-09-23 18:56:46,852 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:56:46] "GET / HTTP/1.1" 200 -
+2025-09-23 18:57:05,419 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:57:05] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:57:05,685 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:57:05] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-09-23 18:57:41,541 - werkzeug - INFO - 10.112.73.153 - - [23/Sep/2025 18:57:41] "GET / HTTP/1.1" 200 -
+2025-09-23 18:57:41,702 - werkzeug - INFO - 10.112.73.153 - - [23/Sep/2025 18:57:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-23 18:57:51,937 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:57:51] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:57:52,198 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:57:52] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-09-23 18:58:06,594 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:06] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:58:06,909 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 18:58:06,909 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:06] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 18:58:13,352 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:13] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:58:13,664 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 18:58:13,664 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:13] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 18:58:34,518 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:34] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:58:34,828 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 18:58:34,830 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:34] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 18:58:46,871 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:46] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 18:58:47,184 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 18:58:47,185 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 18:58:47] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 19:17:57,338 - werkzeug - INFO - 10.112.73.153 - - [23/Sep/2025 19:17:57] "GET / HTTP/1.1" 200 -
+2025-09-23 19:18:10,914 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:18:10] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 19:18:11,164 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 19:18:11,164 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:18:11] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 19:18:13,242 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 19:18:13,245 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:18:13] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 19:20:00,637 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:00] "OPTIONS /api/register HTTP/1.1" 200 -
+2025-09-23 19:20:01,009 - __main__ - ERROR - Query execution error: 1265 (01000): Data truncated for column 'event_type' at row 1
+2025-09-23 19:20:01,010 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:01] "[35m[1mPOST /api/register HTTP/1.1[0m" 201 -
+2025-09-23 19:20:02,028 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:02] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-23 19:20:02,334 - __main__ - ERROR - Balance retrieval error: list indices must be integers or slices, not str
+2025-09-23 19:20:02,335 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:02] "[35m[1mGET /api/balance HTTP/1.1[0m" 500 -
+2025-09-23 19:20:12,464 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-23 19:20:12,773 - __main__ - ERROR - Balance retrieval error: list indices must be integers or slices, not str
+2025-09-23 19:20:12,773 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:12] "[35m[1mGET /api/balance HTTP/1.1[0m" 500 -
+2025-09-23 19:20:27,379 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:27] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-23 19:20:27,693 - __main__ - ERROR - Balance retrieval error: list indices must be integers or slices, not str
+2025-09-23 19:20:27,693 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 19:20:27] "[35m[1mGET /api/balance HTTP/1.1[0m" 500 -
+2025-09-23 22:17:29,945 - werkzeug - INFO - 10.112.73.153 - - [23/Sep/2025 22:17:29] "GET / HTTP/1.1" 200 -
+2025-09-23 22:17:30,198 - werkzeug - INFO - 10.112.73.153 - - [23/Sep/2025 22:17:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-23 22:17:43,632 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:17:43] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 22:17:43,859 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 22:17:43,860 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:17:43] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 22:30:35,442 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:30:35] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 22:30:35,707 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 22:30:35,708 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:30:35] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-23 22:30:56,672 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:30:56] "OPTIONS /api/register HTTP/1.1" 200 -
+2025-09-23 22:30:56,983 - __main__ - ERROR - Query execution error: 1265 (01000): Data truncated for column 'event_type' at row 1
+2025-09-23 22:30:56,984 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:30:56] "[31m[1mPOST /api/register HTTP/1.1[0m" 409 -
+2025-09-23 22:33:26,412 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:33:26] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-23 22:33:26,680 - __main__ - ERROR - Login error: list indices must be integers or slices, not str
+2025-09-23 22:33:26,681 - werkzeug - INFO - 127.0.0.1 - - [23/Sep/2025 22:33:26] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
+2025-09-24 08:14:00,784 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-24 08:14:00,784 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-24 08:14:00,784 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-24 08:14:00,791 - __main__ - INFO - Database 'rural_banking' created or already exists
+2025-09-24 08:14:00,826 - __main__ - INFO - Database tables created successfully
+2025-09-24 08:14:01,246 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-24 08:14:01,246 - __main__ - INFO - Database connection established successfully
+2025-09-24 08:14:01,246 - __main__ - INFO - Starting Rural Banking Security Framework...
+2025-09-24 08:14:01,362 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.112.73.153:5000
+2025-09-24 08:14:01,362 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 08:14:08,708 - werkzeug - INFO - 10.112.73.153 - - [24/Sep/2025 08:14:08] "GET / HTTP/1.1" 200 -
+2025-09-24 08:14:08,927 - werkzeug - INFO - 10.112.73.153 - - [24/Sep/2025 08:14:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-24 08:14:20,173 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:20] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-24 08:14:20,625 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:20] "POST /api/login HTTP/1.1" 200 -
+2025-09-24 08:14:21,647 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:21] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:14:21,984 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:21] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:14:22,232 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:22] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:14:22,305 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:22] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:14:32,388 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:32] "OPTIONS /api/transactions?limit=20 HTTP/1.1" 200 -
+2025-09-24 08:14:32,743 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:32] "GET /api/transactions?limit=20 HTTP/1.1" 200 -
+2025-09-24 08:14:35,314 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:35] "GET /api/transactions?limit=20 HTTP/1.1" 200 -
+2025-09-24 08:14:37,060 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:37] "GET /api/transactions?limit=20 HTTP/1.1" 200 -
+2025-09-24 08:14:48,476 - werkzeug - INFO - 10.112.73.153 - - [24/Sep/2025 08:14:48] "GET / HTTP/1.1" 200 -
+2025-09-24 08:14:48,954 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:48] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:14:49,261 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:49] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:14:49,261 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:14:49,580 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:49] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:14:49,580 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:14:49,831 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:14:49,889 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:14:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:15:19,316 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:19] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:15:19,632 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:19] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:15:19,888 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:19] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:15:19,952 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:19] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:15:49,312 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:49] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:15:49,618 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:15:49,871 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:49] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:15:49,933 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:15:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:16:19,318 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:19] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:16:19,632 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:19] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:16:19,882 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:19] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:16:19,946 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:19] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:16:49,309 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:49] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:16:49,621 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:16:49,864 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:49] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:16:49,937 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:16:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:17:19,311 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:19] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:17:19,626 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:19] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:17:19,882 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:19] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:17:19,943 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:19] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:17:49,316 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:49] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:17:49,627 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:17:49,881 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:49] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:17:49,945 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:17:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:18:41,306 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:18:41] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:18:41,620 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:18:41] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:18:41,869 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:18:41] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:18:41,940 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:18:41] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:19:42,621 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:19:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:19:42,865 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:19:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:19:42,937 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:19:42] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:19:43,184 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:19:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:20:43,618 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:20:43] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:20:43,877 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:20:43] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:20:43,929 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:20:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:20:44,197 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:20:44] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:21:35,931 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:35] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:21:36,246 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:36] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:21:36,510 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:36] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:21:36,575 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:36] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:21:49,316 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:49] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:21:49,628 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:21:49,890 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:49] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:21:49,955 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:21:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:22:19,307 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:22:19] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:22:19,621 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:22:19] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:22:19,881 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:22:19] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:22:19,957 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:22:19] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:23:46,624 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:23:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:23:46,882 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:23:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:23:46,939 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:23:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:23:47,211 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:23:47] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:24:46,311 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:24:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:24:46,631 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:24:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:24:46,877 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:24:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:24:46,950 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:24:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:25:46,319 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:25:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:25:46,638 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:25:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:25:46,893 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:25:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:25:46,968 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:25:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:26:46,322 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:26:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:26:46,646 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:26:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:26:46,900 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:26:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:26:46,966 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:26:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:27:46,317 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:27:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:27:46,623 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:27:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:27:46,877 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:27:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:27:46,951 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:27:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:28:46,310 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:28:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:28:46,620 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:28:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:28:46,880 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:28:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:28:46,943 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:28:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:29:46,307 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:29:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:29:46,628 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:29:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:29:46,869 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:29:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:29:46,956 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:29:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:30:46,305 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:30:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:30:46,629 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:30:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:30:46,873 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:30:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:30:46,939 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:30:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:31:46,307 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:31:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:31:46,614 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:31:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:31:46,887 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:31:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:31:46,934 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:31:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:32:46,309 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:32:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:32:46,620 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:32:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:32:46,869 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:32:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:32:46,940 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:32:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:33:46,309 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:33:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:33:46,627 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:33:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:33:46,874 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:33:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:33:46,944 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:33:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:34:46,309 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:34:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:34:46,622 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:34:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:34:46,878 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:34:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:34:46,952 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:34:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:35:46,315 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:35:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:35:46,642 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:35:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:35:46,886 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:35:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:35:46,968 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:35:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:36:46,309 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:36:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:36:46,626 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:36:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:36:46,870 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:36:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:36:46,941 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:36:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:37:46,326 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:37:46] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:37:46,640 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:37:46] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:37:46,893 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:37:46] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:37:46,950 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:37:46] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:45:22,972 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:45:22] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 08:45:23,244 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:45:23] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 08:45:23,289 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:45:23] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 08:45:23,572 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 08:45:23] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:09:42,809 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:09:43,119 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:43] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:09:43,129 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:09:43,449 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:09:47,953 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:47] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:09:48,271 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:48] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:09:48,510 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:48] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:09:48,582 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:48] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:09:49,030 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:09:49,347 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:09:49,617 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:49] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:09:49,657 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:09:49] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:11:36,789 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-24 20:11:36,789 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-24 20:11:36,790 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-24 20:11:36,805 - __main__ - INFO - Database 'rural_banking' created or already exists
+2025-09-24 20:11:36,831 - __main__ - INFO - Database tables created successfully
+2025-09-24 20:11:37,252 - __main__ - INFO - Initializing Rural Banking Security Framework...
+2025-09-24 20:11:37,253 - __main__ - INFO - Database connection established successfully
+2025-09-24 20:11:37,253 - __main__ - INFO - Starting Rural Banking Security Framework...
+2025-09-24 20:11:37,339 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.62.212.153:5000
+2025-09-24 20:11:37,341 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 20:11:42,428 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:42] "GET / HTTP/1.1" 200 -
+2025-09-24 20:11:42,597 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-24 20:11:57,696 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:57] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-09-24 20:11:58,068 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:58] "POST /api/login HTTP/1.1" 200 -
+2025-09-24 20:11:59,081 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:59] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:11:59,393 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:59] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:11:59,650 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:59] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:11:59,701 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:11:59] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:12:12,477 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:12:12,792 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:12:13,046 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:12:13,114 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:12:42,481 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:12:42,791 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:12:43,042 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:12:43,109 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:12:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:13:12,480 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:13:12,784 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:13:13,045 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:13:13,104 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:13:42,476 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:13:42,782 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:13:43,039 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:13:43,090 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:13:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:14:12,469 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:14:12,777 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:14:13,029 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:14:13,094 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:14:42,473 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:14:42,786 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:14:43,037 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:14:43,107 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:14:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:15:12,479 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:15:12,792 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:15:13,040 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:15:13,108 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:15:42,472 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:15:42,781 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:15:43,040 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:15:43,095 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:15:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:16:12,478 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:16:12,791 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:16:13,051 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:16:13,110 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:16:42,474 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:16:42,788 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:16:43,036 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:16:43,110 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:16:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:17:12,479 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:17:12,792 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:17:13,049 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:17:13,112 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:17:42,473 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:17:42,785 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:17:43,034 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:17:43,099 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:17:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:18:12,472 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:18:12,781 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:18:13,031 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:18:13,100 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:18:42,477 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:18:42,785 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:18:43,039 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:18:43,109 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:18:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:19:12,476 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:12] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:19:12,786 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:12] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:19:13,040 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:13] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:19:13,104 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:13] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:19:42,477 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:42] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:19:42,797 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:42] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:19:43,044 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:43] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:19:43,114 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:19:43] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:20:49,894 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:20:49] "OPTIONS /api/transaction HTTP/1.1" 200 -
+2025-09-24 20:20:50,171 - __main__ - ERROR - Transaction creation error: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+2025-09-24 20:20:50,171 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:20:50] "[35m[1mPOST /api/transaction HTTP/1.1[0m" 500 -
+2025-09-24 20:20:54,339 - __main__ - ERROR - Transaction creation error: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+2025-09-24 20:20:54,339 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:20:54] "[35m[1mPOST /api/transaction HTTP/1.1[0m" 500 -
+2025-09-24 20:21:15,804 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:21:15] "OPTIONS /api/transaction HTTP/1.1" 200 -
+2025-09-24 20:21:16,060 - __main__ - ERROR - Transaction creation error: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+2025-09-24 20:21:16,064 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:21:16] "[35m[1mPOST /api/transaction HTTP/1.1[0m" 500 -
+2025-09-24 20:21:39,634 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:21:39] "OPTIONS /api/transaction HTTP/1.1" 200 -
+2025-09-24 20:21:39,947 - __main__ - ERROR - Transaction creation error: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+2025-09-24 20:21:39,948 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:21:39] "[35m[1mPOST /api/transaction HTTP/1.1[0m" 500 -
+2025-09-24 20:50:31,968 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:31] "GET / HTTP/1.1" 200 -
+2025-09-24 20:50:32,240 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-24 20:50:32,522 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:32] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:50:32,537 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:32] "OPTIONS /api/balance HTTP/1.1" 200 -
+2025-09-24 20:50:32,771 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:32] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:50:32,831 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:32] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:50:33,076 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:33] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:50:33,082 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:33] "OPTIONS /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:50:33,157 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:33] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:50:33,386 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:33] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:50:34,930 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:34] "GET / HTTP/1.1" 200 -
+2025-09-24 20:50:34,991 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:34] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:50:35,322 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:35] "GET /api/balance HTTP/1.1" 200 -
+2025-09-24 20:50:35,330 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:35] "GET /api/fraud-stats HTTP/1.1" 200 -
+2025-09-24 20:50:35,572 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 20:50:35] "GET /api/fraud-stats HTTP/1.1" 200 -

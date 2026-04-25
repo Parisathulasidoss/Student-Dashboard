@@ -1,0 +1,9 @@
+// ...existing HTML code...
+<script>
+    // Global variables
+    let authToken = localStorage.getItem('authToken');
+    let currentUser = JSON.parse(localStorage.getItem('currentUser') || '{}');
+    let isOnline = navigator.onLine;
+    const API_BASE = '/api'; // Update API base to be relative
+    let screenHistory = [];
+    // ...rest of the JavaScript code...

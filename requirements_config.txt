@@ -1,0 +1,379 @@
+# requirements.txt
+Flask==2.3.3
+Flask-CORS==4.0.0
+mysql-connector-python==8.1.0
+PyJWT==2.8.0
+scikit-learn==1.3.0
+numpy==1.24.3
+Werkzeug==2.3.7
+python-dotenv==1.0.0
+cryptography==41.0.4
+requests==2.31.0
+gunicorn==21.2.0
+
+# config.py
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+class Config:
+    # Database Configuration
+    DB_HOST = os.getenv('DB_HOST', 'localhost')
+    DB_USER = os.getenv('DB_USER', 'root')
+    DB_PASSWORD = os.getenv('DB_PASSWORD', 'password')
+    DB_NAME = os.getenv('DB_NAME', 'rural_banking')
+    
+    # Security Configuration
+    SECRET_KEY = os.getenv('SECRET_KEY', 'your-secret-key-change-in-production')
+    JWT_SECRET = os.getenv('JWT_SECRET', 'your-jwt-secret-change-in-production')
+    JWT_EXPIRY_HOURS = int(os.getenv('JWT_EXPIRY_HOURS', '24'))
+    
+    # Fraud Detection Settings
+    FRAUD_THRESHOLD = float(os.getenv('FRAUD_THRESHOLD', '0.7'))
+    MAX_DAILY_AMOUNT = float(os.getenv('MAX_DAILY_AMOUNT', '50000'))
+    MAX_TRANSACTION_AMOUNT = float(os.getenv('MAX_TRANSACTION_AMOUNT', '25000'))
+    
+    # Security Settings
+    MAX_LOGIN_ATTEMPTS = int(os.getenv('MAX_LOGIN_ATTEMPTS', '3'))
+    ACCOUNT_LOCKOUT_MINUTES = int(os.getenv('ACCOUNT_LOCKOUT_MINUTES', '30'))
+    
+    # Notification Settings
+    SMS_API_KEY = os.getenv('SMS_API_KEY', '')
+    SMS_SENDER_ID = os.getenv('SMS_SENDER_ID', 'SECBANK')
+    EMAIL_HOST = os.getenv('EMAIL_HOST', 'smtp.gmail.com')
+    EMAIL_PORT = int(os.getenv('EMAIL_PORT', '587'))
+    EMAIL_USERNAME = os.getenv('EMAIL_USERNAME', '')
+    EMAIL_PASSWORD = os.getenv('EMAIL_PASSWORD', '')
+    
+    # Application Settings
+    DEBUG = os.getenv('FLASK_DEBUG', 'False').lower() == 'true'
+    HOST = os.getenv('FLASK_HOST', '0.0.0.0')
+    PORT = int(os.getenv('FLASK_PORT', '5000'))
+    
+    # Rate Limiting
+    RATE_LIMIT_REQUESTS = int(os.getenv('RATE_LIMIT_REQUESTS', '100'))
+    RATE_LIMIT_WINDOW = int(os.getenv('RATE_LIMIT_WINDOW', '3600'))  # 1 hour
+
+# .env (environment variables file)
+# Copy this content to a .env file in your project root
+
+# Database Configuration
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_mysql_password
+DB_NAME=rural_banking
+
+# Security Keys (IMPORTANT: Change these in production!)
+SECRET_KEY=your-super-secret-key-change-this-in-production-12345
+JWT_SECRET=your-jwt-secret-key-change-this-in-production-67890
+
+# Application Settings
+FLASK_DEBUG=True
+FLASK_HOST=0.0.0.0
+FLASK_PORT=5000
+
+# Fraud Detection Settings
+FRAUD_THRESHOLD=0.7
+MAX_DAILY_AMOUNT=50000
+MAX_TRANSACTION_AMOUNT=25000
+
+# Security Settings
+MAX_LOGIN_ATTEMPTS=3
+ACCOUNT_LOCKOUT_MINUTES=30
+
+# Rate Limiting
+RATE_LIMIT_REQUESTS=100
+RATE_LIMIT_WINDOW=3600
+
+# SMS Configuration (Optional - for OTP)
+SMS_API_KEY=your_sms_api_key
+SMS_SENDER_ID=SECBANK
+
+# Email Configuration (Optional - for notifications)
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USERNAME=your_email@gmail.com
+EMAIL_PASSWORD=your_app_password
+
+# Production Settings
+# Set these for production deployment
+# FLASK_DEBUG=False
+# JWT_EXPIRY_HOURS=24
+
+# Docker Configuration Files
+
+# Dockerfile
+FROM python:3.9-slim
+
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    gcc \
+    default-libmysqlclient-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy requirements first for better caching
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy application files
+COPY . .
+
+# Create non-root user for security
+RUN useradd -m -u 1000 appuser && chown -R appuser:appuser /app
+USER appuser
+
+# Expose port
+EXPOSE 5000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=30s --start-period=5s --retries=3 \
+    CMD python -c "import requests; requests.get('http://localhost:5000/api/health', timeout=10)"
+
+# Run the application
+CMD ["gunicorn", "--bind", "0.0.0.0:5000", "--workers", "4", "--worker-class", "sync", "--timeout", "120", "app:app"]
+
+# docker-compose.yml
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: rural_banking_db
+    environment:
+      MYSQL_ROOT_PASSWORD: securepassword123
+      MYSQL_DATABASE: rural_banking
+      MYSQL_USER: bankuser
+      MYSQL_PASSWORD: bankpass123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./setup_database.sql:/docker-entrypoint-initdb.d/setup_database.sql
+    command: --default-authentication-plugin=mysql_native_password
+    restart: unless-stopped
+    networks:
+      - banking_network
+
+  app:
+    build: .
+    container_name: rural_banking_app
+    environment:
+      DB_HOST: mysql
+      DB_USER: bankuser
+      DB_PASSWORD: bankpass123
+      DB_NAME: rural_banking
+      SECRET_KEY: production-secret-key-change-this
+      JWT_SECRET: production-jwt-secret-change-this
+      FLASK_DEBUG: "False"
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mysql
+    restart: unless-stopped
+    networks:
+      - banking_network
+    volumes:
+      - ./templates:/app/templates
+      - ./static:/app/static
+
+  nginx:
+    image: nginx:alpine
+    container_name: rural_banking_nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./ssl:/etc/nginx/ssl
+    depends_on:
+      - app
+    restart: unless-stopped
+    networks:
+      - banking_network
+
+volumes:
+  mysql_data:
+
+networks:
+  banking_network:
+    driver: bridge
+
+# nginx.conf
+events {
+    worker_connections 1024;
+}
+
+http {
+    include /etc/nginx/mime.types;
+    default_type application/octet-stream;
+    
+    # Security headers
+    add_header X-Frame-Options DENY;
+    add_header X-Content-Type-Options nosniff;
+    add_header X-XSS-Protection "1; mode=block";
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    
+    # Rate limiting
+    limit_req_zone $binary_remote_addr zone=login:10m rate=5r/m;
+    limit_req_zone $binary_remote_addr zone=api:10m rate=30r/m;
+    
+    upstream app {
+        server app:5000;
+    }
+    
+    server {
+        listen 80;
+        server_name localhost;
+        
+        # Redirect HTTP to HTTPS in production
+        # return 301 https://$server_name$request_uri;
+        
+        # For development, serve directly
+        location / {
+            proxy_pass http://app;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+            
+            # Timeout settings
+            proxy_connect_timeout 30s;
+            proxy_send_timeout 30s;
+            proxy_read_timeout 30s;
+        }
+        
+        location /api/login {
+            limit_req zone=login burst=3 nodelay;
+            proxy_pass http://app;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        }
+        
+        location /api/ {
+            limit_req zone=api burst=10 nodelay;
+            proxy_pass http://app;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        }
+        
+        # Static files caching
+        location ~* \.(js|css|png|jpg|jpeg|gif|ico|svg)$ {
+            expires 1y;
+            add_header Cache-Control "public, immutable";
+            proxy_pass http://app;
+        }
+    }
+    
+    # HTTPS configuration (uncomment for production)
+    # server {
+    #     listen 443 ssl http2;
+    #     server_name your-domain.com;
+    #     
+    #     ssl_certificate /etc/nginx/ssl/cert.pem;
+    #     ssl_certificate_key /etc/nginx/ssl/key.pem;
+    #     
+    #     ssl_protocols TLSv1.2 TLSv1.3;
+    #     ssl_ciphers ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384;
+    #     ssl_prefer_server_ciphers off;
+    #     
+    #     location / {
+    #         proxy_pass http://app;
+    #         proxy_set_header Host $host;
+    #         proxy_set_header X-Real-IP $remote_addr;
+    #         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    #         proxy_set_header X-Forwarded-Proto https;
+    #     }
+    # }
+}
+
+# Installation and Setup Guide
+
+## Prerequisites
+- Python 3.9 or higher
+- MySQL 8.0 or higher
+- Node.js (optional, for development tools)
+
+## Local Development Setup
+
+1. Clone the repository and navigate to the project directory
+
+2. Create a virtual environment:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+3. Install Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Set up MySQL database:
+   - Install MySQL and start the service
+   - Create a database named 'rural_banking'
+   - Run the SQL setup script: `mysql -u root -p rural_banking < setup_database.sql`
+
+5. Configure environment variables:
+   - Copy the .env template above to a `.env` file
+   - Update the database credentials and security keys
+
+6. Create the templates directory and move the HTML file:
+   ```bash
+   mkdir templates
+   # Move the HTML content to templates/index.html
+   ```
+
+7. Run the application:
+   ```bash
+   python app.py
+   ```
+
+8. Access the application at `http://localhost:5000`
+
+## Docker Deployment
+
+1. Build and run with Docker Compose:
+   ```bash
+   docker-compose up --build
+   ```
+
+2. The application will be available at `http://localhost`
+
+## Production Deployment
+
+1. Update environment variables in `.env` for production
+2. Set up SSL certificates in the `ssl/` directory
+3. Update nginx.conf to enable HTTPS
+4. Use a production-grade MySQL setup
+5. Configure monitoring and logging
+
+## Testing
+
+1. Use the provided test accounts:
+   - Phone: 9876543210, PIN: 1234 (Balance: ₹5000)
+   - Phone: 9876543211, PIN: 1234 (Balance: ₹3000)
+   - Phone: 9876543212, PIN: 1234 (Balance: ₹7500)
+
+## Security Features
+
+- 256-bit encryption for sensitive data
+- JWT-based authentication with expiry
+- Real-time fraud detection using machine learning
+- Rate limiting to prevent abuse
+- Account lockout after failed attempts
+- Secure PIN hashing
+- Transaction monitoring and alerts
+- Device fingerprinting for additional security
+
+## Performance Optimizations
+
+- Optimized for low-end devices (< 2GB RAM)
+- Compressed assets and minimal JavaScript
+- Efficient database queries with proper indexing
+- Caching strategies for frequently accessed data
+- Progressive Web App capabilities for offline usage
